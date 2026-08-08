@@ -5,17 +5,24 @@ import Image from 'next/image';
 import { assets, infoList, toolsData } from '../../../assets/assets.js';
 import { motion } from 'framer-motion';
 import { fadeUp, staggerContainer } from '@/lib/animations';
+import SectionBackdrop from './SectionBackdrop.jsx';
 
 const About = () => {
     return (
         <motion.div
             id="aboutme"
-            className="w-full px-[12%] py-10 scroll-mt-20"
+            className="relative isolate overflow-hidden w-full px-[12%] py-10 scroll-mt-20"
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
         >
+            <SectionBackdrop
+                src="/section-bg-about.webp"
+                reverse
+                className="opacity-45 bg-[length:120%_120%]"
+            />
+
             <motion.h4
                 variants={fadeUp}
                 className="text-center mb-2 text-lg font-ovo"
@@ -36,7 +43,7 @@ const About = () => {
                     className="w-64 sm:w-80 rounded-3xl max-w-none"
                 >
                     <Image
-                        alt=""
+                        alt="Jashan Garg"
                         src={assets.profile_img}
                         className="w-full rounded-3xl"
                     />
@@ -47,12 +54,12 @@ const About = () => {
                         variants={fadeUp}
                         className="mb-10 max-w-2xl font-ovo"
                     >
-                        I’m a Computer Science student at PEC Chandigarh who
-                        enjoys building full-stack web applications from the
-                        ground up. I focus on creating clean interfaces,
-                        designing robust backend logic, and writing code that is
-                        easy to maintain and scale. I actively improve my skills
-                        by working on practical, hands-on projects.
+                        I’m pursuing a B.Tech in Computer Science and Engineering
+                        with an AI specialization at PEC Chandigarh. I’ve built
+                        products ranging from a real-time social platform to a
+                        multi-service RAG application. Alongside development, I
+                        solve DSA problems in Java and mentor first-year students
+                        through ACM-CSS programming sessions.
                     </motion.p>
 
                     <motion.ul
@@ -100,7 +107,7 @@ const About = () => {
                                 className="flex items-center justify-center w-12 sm:w-14 aspect-square border border-gray-400 rounded-lg cursor-pointer bg-white/60 backdrop-blur-sm"
                             >
                                 <Image
-                                    alt=""
+                                    alt="Development tool"
                                     src={tool}
                                     className="w-5 sm:w-7"
                                 />

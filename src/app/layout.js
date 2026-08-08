@@ -1,6 +1,12 @@
 import { Outfit, Ovo } from 'next/font/google';
 import './globals.css';
 
+export const metadata = {
+    title: 'Jashan Garg | Software & AI Engineer',
+    description:
+        'Portfolio of Jashan Garg, a CSE (AI) student at PEC Chandigarh building full-stack and AI products.',
+};
+
 const outfit = Outfit({
     subsets: ['latin'],
     weight: ['400', '500', '600', '700'],
