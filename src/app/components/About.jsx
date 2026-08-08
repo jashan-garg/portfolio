@@ -47,12 +47,13 @@ const About = () => {
                         variants={fadeUp}
                         className="mb-10 max-w-2xl font-ovo"
                     >
-                        I’m a Computer Science student at PEC Chandigarh who
-                        enjoys building full-stack web applications from the
-                        ground up. I focus on creating clean interfaces,
-                        designing robust backend logic, and writing code that is
-                        easy to maintain and scale. I actively improve my skills
-                        by working on practical, hands-on projects.
+                        I’m a third-year Computer Science and Engineering (AI)
+                        student at PEC Chandigarh. I build end-to-end products
+                        across React and Next.js frontends, Node.js backends,
+                        real-time systems, and retrieval-based AI workflows. I
+                        care about clear architecture, secure APIs, measurable
+                        performance, and shipping systems that hold up beyond a
+                        demo.
                     </motion.p>
 
                     <motion.ul

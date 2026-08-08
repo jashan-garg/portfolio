@@ -38,9 +38,9 @@ const Projects = () => {
                     variants={fadeUp}
                     className="max-w-2xl text-center font-ovo text-gray-600"
                 >
-                    This section showcases projects and hands-on practice that
-                    demonstrate my understanding of full-stack development
-                    concepts and real-world application design.
+                    Selected work across distributed AI systems, full-stack
+                    product development, real-time features, and interview-ready
+                    problem solving.
                 </motion.p>
 
                 <motion.ul

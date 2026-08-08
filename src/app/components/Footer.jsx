@@ -9,7 +9,7 @@ import { fadeIn } from '@/lib/animations';
 const Footer = () => {
     return (
         <motion.footer
-            className="w-full px-[12%] py-6 border-t border-gray-200"
+            className="w-full px-[12%] py-6 border-t border-white/70 bg-white/45 backdrop-blur-xl shadow-[0_-12px_40px_rgba(71,39,92,0.08)] supports-[backdrop-filter]:bg-white/35"
             variants={fadeIn}
             initial="hidden"
             whileInView="visible"
@@ -53,7 +53,7 @@ const Footer = () => {
                     </a>
 
                     <a
-                        href="mailto:jashangarg961@example.com"
+                        href="mailto:jashangarg961@gmail.com"
                         className="flex items-center gap-1 hover:text-black transition"
                     >
                         <Image

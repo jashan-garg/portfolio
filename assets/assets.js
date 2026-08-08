@@ -85,20 +85,20 @@ export const infoList = [
         icon: assets.code_icon,
         iconDark: assets.code_icon_dark,
         title: 'Languages',
-        description: 'Java, C++, Python, JavaScript, TypeScript, HTML, CSS',
+        description: 'Java, Python, JavaScript, TypeScript, HTML, CSS',
     },
     {
         icon: assets.project_icon,
         iconDark: assets.project_icon_dark,
-        title: 'Web Technologies',
+        title: 'Engineering Stack',
         description:
-            'Next.js, React, Node.js, Express.js, MongoDB, REST APIs, JWT auth',
+            'React, Next.js, Node.js, MongoDB, Redis, Docker, AWS, LangGraph, RAG',
     },
     {
         icon: assets.edu_icon,
         iconDark: assets.edu_icon_dark,
         title: 'Education',
-        description: 'B.Tech in Computer Science, PEC Chandigarh (2024 – 2028)',
+        description: 'B.Tech in CSE (AI), PEC Chandigarh - Expected 2028',
     },
 ];
 
@@ -111,27 +111,27 @@ export const toolsData = [
 
 export const projectList = [
     {
-        icon: assets.linkedin,
-        title: 'LinkedIn Clone',
+        icon: assets.project_icon,
+        title: 'Cortex AI',
         description:
-            'A LinkedIn-inspired full-stack web application with authentication, posts, and profile management.',
+            'A multi-platform RAG chat system with five microservices, LangGraph agent workflows, Qdrant retrieval, Redis caching, Firebase Auth, Razorpay, and AWS S3.',
+        github: 'https://github.com/jashan-garg/cortex-ai',
+        platformIcon: assets.project_icon,
+    },
+    {
+        icon: assets.linkedin,
+        title: 'Orbit',
+        description:
+            'A LinkedIn-inspired social platform with JWT authentication, Cloudinary media, REST APIs, real-time Socket.io updates, infinite scrolling, and optimistic UI.',
         github: 'https://github.com/jashan-garg/linkedIn_clone',
         demo: 'https://linkedin-frontend-bhav.onrender.com/signup',
         platformIcon: assets.linkedin,
     },
     {
-        icon: assets.vercel,
-        title: 'Portfolio Website',
-        description:
-            'A responsive personal portfolio built using Next.js and Tailwind CSS to showcase projects, skills, and contact information.',
-        github: 'https://github.com/jashan-garg/portfolio',
-        platformIcon: assets.vercel,
-    },
-    {
         icon: assets.leetcode,
         title: 'DSA & Problem Solving',
         description:
-            'Solved a wide range of Data Structures and Algorithms problems to strengthen problem-solving skills.',
+            'Solved 400+ DSA problems in Java, reached a 1480 peak LeetCode contest rating, and maintained 200+ active coding days.',
         leetcode: 'https://leetcode.com/u/jashan-garg/',
         platformIcon: assets.leetcode,
     },

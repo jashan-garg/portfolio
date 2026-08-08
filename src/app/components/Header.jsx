@@ -36,9 +36,7 @@ const Header = () => {
                     pauseDuration={1500}
                     showCursor
                     cursorCharacter="_"
-                    texts={["Hi! I'm Jashan Garg"]}
                     deletingSpeed={50}
-                    variableSpeedEnabled={false}
                     cursorBlinkDuration={0.5}
                 />
             </motion.h3>
@@ -48,7 +46,7 @@ const Header = () => {
                 className="text-3xl sm:text-6xl lg:text-[66px] font-ovo"
             >
                 <TrueFocus
-                    sentence="Full-stack web developer"
+                    sentence="Full-stack & AI engineer"
                     manualMode={false}
                     blurAmount={5}
                     borderColor="#D9A6A6"
@@ -58,7 +56,7 @@ const Header = () => {
             </motion.h1>
 
             <SplitText
-                text="I’m a Computer Science student at PEC Chandigarh with a strong interest in building clean, scalable web applications. I enjoy turning ideas into real-world products using modern web technologies. Currently, I’m focused on strengthening my full-stack skills, writing maintainable code, and learning how real systems are designed and scaled."
+                text="I’m a CSE (AI) student at PEC Chandigarh building reliable full-stack and AI products. My work spans real-time social systems, RAG workflows, microservices, and cloud deployment, backed by consistent Java and DSA practice."
                 delay={5}
                 duration={1.25}
                 ease="power3.out"
@@ -68,7 +66,6 @@ const Header = () => {
                 threshold={0.1}
                 rootMargin="-100px"
                 textAlign="center"
-                showCallback
             />
 
             <motion.div
