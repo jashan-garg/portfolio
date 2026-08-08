@@ -5,23 +5,16 @@ import Image from 'next/image';
 import { assets } from '../../../assets/assets';
 import { motion } from 'framer-motion';
 import { fadeIn } from '@/lib/animations';
-import SectionBackdrop from './SectionBackdrop.jsx';
 
 const Footer = () => {
     return (
         <motion.footer
-            className="relative isolate overflow-hidden w-full px-[12%] py-6 border-t border-gray-200 bg-white/55 backdrop-blur-md"
+            className="w-full px-[12%] py-6 border-t border-gray-200"
             variants={fadeIn}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true }}
         >
-            <SectionBackdrop
-                src="/section-bg-projects.webp"
-                reverse
-                className="opacity-30 bg-[length:115%_auto]"
-            />
-
             <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-gray-600">
                 {/* Left */}
                 <p className="text-center md:text-left">
@@ -60,7 +53,7 @@ const Footer = () => {
                     </a>
 
                     <a
-                        href="mailto:jashangarg961@gmail.com"
+                        href="mailto:jashangarg961@example.com"
                         className="flex items-center gap-1 hover:text-black transition"
                     >
                         <Image

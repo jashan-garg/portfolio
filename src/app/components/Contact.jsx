@@ -5,7 +5,6 @@ import Image from 'next/image';
 import { assets } from '../../../assets/assets';
 import { motion } from 'framer-motion';
 import { fadeUp, staggerContainer } from '@/lib/animations';
-import SectionBackdrop from './SectionBackdrop.jsx';
 
 const Contact = () => {
     const [isSending, setIsSending] = useState(false);
@@ -59,18 +58,12 @@ const Contact = () => {
     return (
         <motion.div
             id="contact"
-            className="relative isolate overflow-hidden w-full px-[12%] py-10 scroll-mt-20"
+            className="w-full px-[12%] py-10 scroll-mt-20 bg-[url('/footer-bg-color.png')] bg-no-repeat bg-center bg-size-[90%_auto]"
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
         >
-            <SectionBackdrop
-                src="/footer-bg-color.png"
-                reverse
-                className="opacity-65 bg-[length:105%_auto]"
-            />
-
             <motion.h4
                 variants={fadeUp}
                 className="text-center mb-2 text-lg font-ovo"

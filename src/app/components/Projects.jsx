@@ -5,23 +5,17 @@ import Image from 'next/image';
 import { projectList } from '../../../assets/assets.js';
 import { motion } from 'framer-motion';
 import { fadeUp, staggerContainer } from '@/lib/animations';
-import SectionBackdrop from './SectionBackdrop.jsx';
 
 const Projects = () => {
     return (
         <motion.div
             id="mywork"
-            className="relative isolate overflow-hidden w-full px-[12%] py-10 scroll-mt-20"
+            className="w-full px-[12%] py-10 scroll-mt-20"
             variants={staggerContainer}
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, margin: '-100px' }}
         >
-            <SectionBackdrop
-                src="/section-bg-projects.webp"
-                className="opacity-50 bg-[length:125%_125%]"
-            />
-
             <motion.h4
                 variants={fadeUp}
                 className="text-center mb-2 text-lg font-ovo"
@@ -58,9 +52,7 @@ const Projects = () => {
                             {
                                 icon,
                                 title,
-                                subtitle,
                                 description,
-                                technologies,
                                 github,
                                 demo,
                                 leetcode,
@@ -87,27 +79,9 @@ const Projects = () => {
                                     {title}
                                 </h3>
 
-                                <p className="-mt-3 mb-3 text-xs font-medium uppercase tracking-[0.14em] text-gray-500">
-                                    {subtitle}
-                                </p>
-
                                 <p className="text-gray-600 text-sm mb-4">
                                     {description}
                                 </p>
-
-                                <div
-                                    className="flex flex-wrap gap-2"
-                                    aria-label={`${title} technologies`}
-                                >
-                                    {technologies?.map((technology) => (
-                                        <span
-                                            key={technology}
-                                            className="rounded-full bg-gray-100 px-3 py-1 text-xs text-gray-600"
-                                        >
-                                            {technology}
-                                        </span>
-                                    ))}
-                                </div>
 
                                 {/* Links */}
                                 <div className="flex flex-wrap items-center gap-3 mt-4">

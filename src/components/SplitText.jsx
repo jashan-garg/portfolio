@@ -32,9 +32,13 @@ const SplitText = ({
   }, [onLetterAnimationComplete]);
 
   useEffect(() => {
-    document.fonts.ready.then(() => {
+    if (document.fonts.status === 'loaded') {
       setFontsLoaded(true);
-    });
+    } else {
+      document.fonts.ready.then(() => {
+        setFontsLoaded(true);
+      });
+    }
   }, []);
 
   useGSAP(

@@ -8,28 +8,21 @@ import { fadeUp, staggerContainer } from '@/lib/animations';
 import TextType from '../../components/TextType.jsx';
 import SplitText from '../../components/SplitText.jsx';
 import TrueFocus from '../../components/TrueFocus.jsx';
-import SectionBackdrop from './SectionBackdrop.jsx';
 
 const Header = () => {
     return (
         <motion.div
             id="home"
-            className="relative isolate overflow-hidden w-full text-center mx-auto min-h-screen px-[6%] pt-28 flex flex-col items-center justify-center gap-4"
+            className="w-11/12 max-w-3xl text-center mx-auto min-h-screen pt-28 flex flex-col items-center justify-center gap-4"
             variants={staggerContainer}
             initial="hidden"
             animate="visible"
         >
-            <SectionBackdrop
-                src="/section-bg-hero.webp"
-                className="opacity-45 bg-[length:115%_115%]"
-            />
-
             <motion.div variants={fadeUp}>
                 <Image
                     src={assets.profile_img}
-                    alt="Jashan Garg"
+                    alt=""
                     className="rounded-full w-48"
-                    priority
                 />
             </motion.div>
 
@@ -43,7 +36,9 @@ const Header = () => {
                     pauseDuration={1500}
                     showCursor
                     cursorCharacter="_"
-                    loop={false}
+                    texts={["Hi! I'm Jashan Garg"]}
+                    deletingSpeed={50}
+                    variableSpeedEnabled={false}
                     cursorBlinkDuration={0.5}
                 />
             </motion.h3>
@@ -53,7 +48,7 @@ const Header = () => {
                 className="text-3xl sm:text-6xl lg:text-[66px] font-ovo"
             >
                 <TrueFocus
-                    sentence="Software & AI engineer"
+                    sentence="Full-stack web developer"
                     manualMode={false}
                     blurAmount={5}
                     borderColor="#D9A6A6"
@@ -63,7 +58,7 @@ const Header = () => {
             </motion.h1>
 
             <SplitText
-                text="I’m a third-year CSE (AI) student at PEC Chandigarh building full-stack and AI products with React, Node.js, LangGraph, Redis, Docker and AWS. I care about reliable systems, clear product thinking and code I can explain end to end."
+                text="I’m a Computer Science student at PEC Chandigarh with a strong interest in building clean, scalable web applications. I enjoy turning ideas into real-world products using modern web technologies. Currently, I’m focused on strengthening my full-stack skills, writing maintainable code, and learning how real systems are designed and scaled."
                 delay={5}
                 duration={1.25}
                 ease="power3.out"
@@ -74,7 +69,6 @@ const Header = () => {
                 rootMargin="-100px"
                 textAlign="center"
                 showCallback
-                className="max-w-3xl"
             />
 
             <motion.div
@@ -87,7 +81,7 @@ const Header = () => {
                     whileTap={{ scale: 0.96 }}
                     className="px-10 py-3 border rounded-full border-white bg-black text-white flex items-center gap-2"
                 >
-                    Contact me
+                    contact me
                     <Image
                         src={assets.right_arrow_white}
                         alt=""
@@ -103,7 +97,7 @@ const Header = () => {
                     whileTap={{ scale: 0.96 }}
                     className="px-10 py-3 border rounded-full border-gray-500 flex items-center gap-2 bg-white/60 backdrop-blur-sm"
                 >
-                    View resume
+                    my resume
                     <Image src={assets.download_icon} alt="" className="w-4" />
                 </motion.a>
             </motion.div>
