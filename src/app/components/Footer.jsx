@@ -73,6 +73,9 @@ const Footer = () => {
 
                     <span className="hidden md:inline text-gray-300">|</span>
 
+                    <a href="/lapline" className="hover:text-black transition">
+                        LAPLINE
+                    </a>
                     <a href="#top" className="hover:text-black transition">
                         Back to top
                     </a>
