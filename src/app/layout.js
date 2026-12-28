@@ -13,6 +13,11 @@ const ovo = Ovo({
     variable: '--font-ovo',
 });
 
+export const metadata = {
+    title: "Jashan Garg" + ' | LAPLINE',
+    description: 'Portfolio of Jashan Garg, proprietor of LAPLINE, a software and WhatsApp automation business based in Punjab, India.',
+}
+
 export default function RootLayout({ children }) {
     return (
         <html

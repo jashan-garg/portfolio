@@ -7,7 +7,7 @@ export default function Template({ children }) {
     return (
         <motion.div
             className="relative"
-            initial={{ opacity: 0, y: 12 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{

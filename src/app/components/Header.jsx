@@ -55,6 +55,11 @@ const Header = () => {
                 />
             </motion.h1>
 
+            <p className="text-base leading-6">
+                I run <a className="font-semibold underline underline-offset-4" href="/lapline">LAPLINE</a>,
+                my software and WhatsApp automation business in Punjab, India.
+            </p>
+
             <SplitText
                 text="I’m a CSE (AI) student at PEC Chandigarh building reliable full-stack and AI products. My work spans real-time social systems, RAG workflows, microservices, and cloud deployment, backed by consistent Java and DSA practice."
                 delay={5}
